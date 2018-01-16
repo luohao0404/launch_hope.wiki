@@ -55,12 +55,8 @@
 
 `print(d)`
  ## 結果
-`C:\Users\rakuf\Desktop\wk>python test.py`
-
-`1`
-
-`ABC`
-
-`[1, 2, 3, 4, 5]`
-
-`{'apple': 10, 'orange': 20, 'banana': 30}`
+C:\Users\rakuf\Desktop\wk>python test.py
+* 1
+* ABC
+* [1, 2, 3, 4, 5]
+* {'apple': 10, 'orange': 20, 'banana': 30}
