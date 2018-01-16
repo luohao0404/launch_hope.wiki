@@ -6,4 +6,4 @@
 　　公式：http://www.python.org
 # インストール
 * 　　windows環境変数の設定（自動設定選択可能）
-* 　　確認：
+* 　　確認：cmdでpython
