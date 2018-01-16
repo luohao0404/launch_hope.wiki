@@ -38,11 +38,16 @@ C:\Users\rakuf\Desktop\wk>
 
 ```python3:test.py
 # -*- coding: utf-8 -*-
-# 変数を定義する
+# 定義
 a = 1 # 数値
 b = 'ABC' # 文字列
 c = [1, 2, 3, 4, 5] # リスト
 d = {'apple': 10, 'orange': 20, 'banana': 30}  # 辞書
+# 出力
+print(a) 
+print(b)
+print(c) 
+print(d)
 ```
 
 結果
