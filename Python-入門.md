@@ -7,3 +7,5 @@
 # インストール
 * 　　windows環境変数の設定（自動設定選択可能）
 * 　　確認：cmdでpython
+
+![ttt](file:///C:/Users/rakuf/Desktop/wk/12.bmp)
