@@ -30,3 +30,37 @@
 ***
 # インデント
 ※注意：ブロックごとにインデントしないと認識ができない。
+***
+# 変数
+ ## code
+`# -*- coding: utf-8 -*-`
+
+`# 変数を定義する`
+
+`a = 1 # 数値`
+
+`b = 'ABC' # 文字列`
+
+`c = [1, 2, 3, 4, 5] # リスト`
+
+`d = {'apple': 10, 'orange': 20, 'banana': 30}  # 辞書`
+ 
+`# 定義した変数の内容を出力してみる`
+
+`print(a) `
+
+`print(b)`
+
+`print(c) `
+
+`print(d)`
+ ## 結果
+`C:\Users\rakuf\Desktop\wk>python test.py`
+
+`1`
+
+`ABC`
+
+`[1, 2, 3, 4, 5]`
+
+`{'apple': 10, 'orange': 20, 'banana': 30}`
